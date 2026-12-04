@@ -81,7 +81,3 @@ In the day-ahead market, the last unit that is dispatched is often scheduled in 
 ## Tools
 
 Python, PostgreSQL, SQL. Claude Code is used as an assistant, with approval before every change, a read-only database role, backups, and the checks described above.
-
-## Contact
-
-Georgios Zisopoulos, Athens, Greece
